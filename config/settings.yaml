@@ -1,0 +1,24 @@
+project:
+  name: BoxLab
+  version: 0.1.0
+
+market:
+  symbol: XAUUSD
+  timeframe: M15
+
+data:
+  start: "2020-01-01"
+  end: "2026-07-21"
+
+risk:
+  percent: 1
+
+zones:
+  buy: 20
+  sell: 20
+  middle: 60
+
+sessions:
+  asian: false
+  london: true
+  newyork: true

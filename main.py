@@ -1,6 +1,6 @@
 from app.config_loader import ConfigLoader
 from app.core.logger import BoxLogger
-
+from app.data.loader import DataCenter
 
 def banner():
 
@@ -13,6 +13,8 @@ def banner():
 
 
 def main():
+    dc = DataCenter()
+    dc.info()
 
     log = BoxLogger()
 
